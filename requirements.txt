@@ -1,0 +1,6 @@
+transformers
+PyTorch
+accelerate
+bitsandbytes
+kagglehub
+kaggle
